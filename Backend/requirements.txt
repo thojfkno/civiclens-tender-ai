@@ -22,3 +22,6 @@ requests==2.31.0
 # CORS + utilities
 httpx==0.26.0
 pydantic==2.5.3
+pdfplumber
+python-docx
+reportlab
