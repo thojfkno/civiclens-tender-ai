@@ -2,7 +2,7 @@ import { useState, useEffect } from "react"
 import axios from "axios"
 import { PieChart, Pie, Cell, Tooltip, ResponsiveContainer } from "recharts"
 
-const API = "http://localhost:8000/api"
+const API = "https://civiclens-tender-ai-production.up.railway.app/api"
 const COLORS = { "High Risk": "#E24B4A", "Suspicious": "#EF9F27", "Safe": "#97C459" }
 
 const riskColor = (level) => {
